@@ -1,0 +1,58 @@
+/* ABOUT.CSS */
+.about-section {
+  background-color: #18bc9c;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  max-height: 300px;
+}
+
+.about-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+
+.line {
+  width: 60px;
+  height: 4px;
+  background-color: white;
+  margin: 0 10px;
+}
+
+.star {
+  font-size: 24px;
+}
+
+.about-content {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.about-content p {
+  max-width: 400px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.about-paragraphs {
+  display: flex;
+  gap: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.about-paragraphs p {
+  flex: 1;
+}
+
